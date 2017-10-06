@@ -237,3 +237,6 @@ camera.hal1.packagelist=com.skype.raider,com.google.android.talk
 #properties for limiting preview size in camera
 camera.display.umax=1920x1080
 camera.display.lmax=1280x720
+
+#property to select 3/6 MIC
+ro.qc.sdk.fwk.mic_support=6
